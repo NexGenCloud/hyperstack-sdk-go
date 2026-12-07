@@ -16379,14 +16379,14 @@ components:
         host: host
         name: name
         resources:
-        - amount: 2
+        - amount: 2.3021358869347655
           actual_price: 5.637376656633329
           rate: 3.616076749251911
           price: 9.301444243932576
           name: name
           type: type
           discounted_rate: 7.061401241503109
-        - amount: 2
+        - amount: 2.3021358869347655
           actual_price: 5.637376656633329
           rate: 3.616076749251911
           price: 9.301444243932576
@@ -18464,7 +18464,7 @@ components:
       type: object
     PricebookResourceObjectResponseForCustomer:
       example:
-        amount: 2
+        amount: 2.3021358869347655
         actual_price: 5.637376656633329
         rate: 3.616076749251911
         price: 9.301444243932576
@@ -18475,7 +18475,7 @@ components:
         actual_price:
           type: number
         amount:
-          type: integer
+          type: number
         discounted_rate:
           type: number
         name:
@@ -18833,14 +18833,14 @@ components:
             host: host
             name: name
             resources:
-            - amount: 2
+            - amount: 2.3021358869347655
               actual_price: 5.637376656633329
               rate: 3.616076749251911
               price: 9.301444243932576
               name: name
               type: type
               discounted_rate: 7.061401241503109
-            - amount: 2
+            - amount: 2.3021358869347655
               actual_price: 5.637376656633329
               rate: 3.616076749251911
               price: 9.301444243932576
@@ -19844,14 +19844,14 @@ components:
           host: host
           name: name
           resources:
-          - amount: 2
+          - amount: 2.3021358869347655
             actual_price: 5.637376656633329
             rate: 3.616076749251911
             price: 9.301444243932576
             name: name
             type: type
             discounted_rate: 7.061401241503109
-          - amount: 2
+          - amount: 2.3021358869347655
             actual_price: 5.637376656633329
             rate: 3.616076749251911
             price: 9.301444243932576

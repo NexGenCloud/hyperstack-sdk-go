@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ActualPrice** | Pointer to **float32** |  | [optional] 
-**Amount** | Pointer to **int32** |  | [optional] 
+**Amount** | Pointer to **float32** |  | [optional] 
 **DiscountedRate** | Pointer to **float32** |  | [optional] 
 **Name** | Pointer to **string** |  | [optional] 
 **Price** | Pointer to **float32** |  | [optional] 
@@ -58,20 +58,20 @@ HasActualPrice returns a boolean if a field has been set.
 
 ### GetAmount
 
-`func (o *PricebookResourceObjectResponseForCustomer) GetAmount() int32`
+`func (o *PricebookResourceObjectResponseForCustomer) GetAmount() float32`
 
 GetAmount returns the Amount field if non-nil, zero value otherwise.
 
 ### GetAmountOk
 
-`func (o *PricebookResourceObjectResponseForCustomer) GetAmountOk() (*int32, bool)`
+`func (o *PricebookResourceObjectResponseForCustomer) GetAmountOk() (*float32, bool)`
 
 GetAmountOk returns a tuple with the Amount field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetAmount
 
-`func (o *PricebookResourceObjectResponseForCustomer) SetAmount(v int32)`
+`func (o *PricebookResourceObjectResponseForCustomer) SetAmount(v float32)`
 
 SetAmount sets Amount field to given value.
 

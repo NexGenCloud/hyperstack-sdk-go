@@ -37,7 +37,7 @@ type InfrahubResourceObjectResponseForCustomer struct {
 // PricebookResourceObjectResponseForCustomer defines model for PricebookResourceObjectResponseForCustomer.
 type PricebookResourceObjectResponseForCustomer struct {
 	ActualPrice    *float32 `json:"actual_price,omitempty"`
-	Amount         *int     `json:"amount,omitempty"`
+	Amount         *float32 `json:"amount,omitempty"`
 	DiscountedRate *float32 `json:"discounted_rate,omitempty"`
 	Name           *string  `json:"name,omitempty"`
 	Price          *float32 `json:"price,omitempty"`
